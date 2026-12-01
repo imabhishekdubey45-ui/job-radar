@@ -539,7 +539,23 @@
     "url": "https://www.glassdoor.co.in/job-listing/epp-analyst-supplier-onboarding-boston-consulting-group-JV_IC2921225_KO0,31_KE32,55.htm?jl=1010335310885"
   },
   {
-    "job_id": "himalayas_523315079",
+    "job_id": "arbeitnow_chief-of-staff-paris-216764",
+    "source": "arbeitnow",
+    "title": "Chief of Staff",
+    "company": "Remanence",
+    "location": "Paris",
+    "work_mode": "Overseas Visa-Sponsored",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Operations"
+    ],
+    "description": "Remanence is pioneering the next era of enterprise AI by building intelligent systems that learn continuously from real-world execution. We transform complex enterprise workflows and business context into dynamic, interactive environments where AI agents can safely learn, adapt, and improve. By combining high-fidelity simulation environments with state-of-the-art training loops, we build specialized models that solve long-horizon, complex tasks with unmatched reliability. We're building the most talent-dense AI team in Europe to make this happen. We closed a $30M seed round led by EQT Ventures and FirstMark and are growing fast across Paris and London. You'll work directly with the CEO and the founding team as their right hand. You'll run the operating rhythm of the company, drive cross-functional projects, and free up the founders' time for research, product and customers. What you'll work on Run the company's operating cadence: weekly priorities, goals, team meetings and follow-up on decisions. Own strategic projects end to end. Examples include opening our London office, setting up key partnerships, and preparing commercial and fundraising processes. Prepare investor and board materials. Manage relationships with our investors, advisors and legal counsel. Work with the founders and our talent team to scale hiring: process, interview scheduling, offers and onboarding. Set up the company's operational foundations: legal, finance, HR administration, tools and office. Represent Remanence externally at events, with partners and with the ecosystem, and coordinate our presence at conferences. Take on the problems no one owns yet, and turn them into processes that work. About you You have 3+ years of experience in a high-ownership role. That could be at a fast-growing startup, in strategy consulting, in investment banking or VC, or as a founder. You are highly organized and reliable, and you move quickly. You can manage many projects at once without dropping details. You write clearly and communicate well with engineers, investors and partners. You're comfortable with ambiguity and enjoy building structure where there is none. You're curious about AI and want to understand the technology and the market we operate in. Fluent English is required; French is a strong plus. Experience in an AI or deep-tech company is a plus. What we offer Competitive compensation and equity. Direct exposure to every part of building a frontier AI company, working closely with the fo",
+    "url": "https://www.arbeitnow.fr/jobs/companies/remanence/chief-of-staff-paris-216764"
+  },
+  {
+    "job_id": "himalayas_377196188",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -559,7 +575,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_332374427",
+    "job_id": "himalayas_312247130",
     "source": "himalayas",
     "title": "Operations Manager",
     "company": "Syd Life AI",
@@ -581,7 +597,7 @@
     "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_569819301",
+    "job_id": "himalayas_811769764",
     "source": "himalayas",
     "title": "Recruiting Operations Analyst",
     "company": "Spotter Labs",
@@ -601,7 +617,7 @@
     "url": "https://himalayas.app/companies/spotter-labs/jobs/recruiting-operations-analyst?utm_source=api"
   },
   {
-    "job_id": "himalayas_375436181",
+    "job_id": "himalayas_764068629",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -620,7 +636,28 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_531154174",
+    "job_id": "himalayas_587582101",
+    "source": "himalayas",
+    "title": "Operations Director, Payments",
+    "company": "Sporty Group",
+    "location": "Remote (Worldwide)",
+    "work_mode": "Remote",
+    "experience_text": "Director",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Director-of-Operations",
+      "Payment-Operations-Director",
+      "Payments-Director",
+      "Fintech-Director",
+      "Director-Of-Payment-Operations",
+      "Director-Of-Payments"
+    ],
+    "description": "About the role As the Director of Payment Operations at Sporty, you’ll be responsible for owning the payment operations strategies whilst providing leadership and expertise in the field of payments for our products used by millions of daily global users. You'll collaborate with talented stakeholders across our remote-working organisation to work on improvements, optimisation initiatives, and integrations to ensure the best payment experience for our customers. We are passionate about caring for our customers and we ensure we are up to date with our latest product development in the Sporty ecosystem so we are able to offer the best experience. What you'll be doing Define, own, and manage core payment operations, core metrics including our KPIs in the area of payment acceptance rates, payment performance, conversion, compliance, cost, and more Oversee the development and implementation of comprehensive fraud prevention and risk management strategies, policies, and procedures to safeguard the organisation's assets and minimise financial losses Continuously analysing market trends across the payment space in order to increase the quality and efficiency of our customers experience Monitor business and process metrics in order to identify solutions and deliver improvements related to core metrics and KPIs Oversee the investigations of suspected fraudulent activities, ensuring timely and thorough analysis of data, documentation, and evidence Collaborate with cross-functional teams including product and engineering to solve local challenges and deliver enhanced CX Recruit, manage, lead, and motivate a team of professionals, ensuring the team builds and maintains a deep understanding of our technology and customers Assess and manage changing payment landscapes and evolving industry trends whilst remaining current on all changes to regulations and systems Ensuring the payments team are remaining current on industry trends Establish and revise policy, enforcing and implementing compliance directives, reviewing system enhancements, and assessing operational needs Ensure end user issues are resolved in a timely manner Manage, recruit and train a team of payment specialists across different geographies Act as a primary POC with network partners to resolve ongoing production issues What you'll bring Fluency in both written and spoken English Bachelor’s or Master’s degree in Finance or a related field Advance knowledge of global payment systems, region specific rules and ",
+    "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
+  },
+  {
+    "job_id": "himalayas_927899241",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -640,28 +677,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_251361765",
-    "source": "himalayas",
-    "title": "Data Operations Associate, Expert Talent Pool",
-    "company": "Clera",
-    "location": "Remote (Worldwide)",
-    "work_mode": "Remote",
-    "experience_text": "Entry-level, Mid-level",
-    "salary_text": "$20 - $40 / year",
-    "posted_text": "Live API",
-    "skills_listed": [
-      "Data-Operations-Associate",
-      "Data-Operations-Specialist",
-      "Data-Operations-Analyst",
-      "Data-Labeling-Specialist",
-      "Data-Quality-Analyst",
-      "Data-Governance-Analyst"
-    ],
-    "description": "About the Role Join an expert network supporting human-data projects for AI research. You will source, curate, and validate data used to train and evaluate AI systems, with project assignments based on your experience. What You'll Do Source and collect documents, images, audio, or video according to project specifications, including capturing new media when requested. Sort, deduplicate, tag, and filter datasets to meet quality standards. Create synthetic examples and validate them against project guidelines. Review annotations and determine whether they are correct, incorrect, or unclear. Run calibration and audit rounds to support consistent annotation quality. Help write and refine labeling guidelines with clear examples. What We're Looking For Zero to five years of experience in data work, research assistance, quality assurance, operations, content review, or a similar detail-focused role. Experience sourcing, collecting, cleaning, or curating data, and checking work against written guidelines or specifications. Comfort with Excel or Google Sheets and web-based tools; experience with annotation platforms such as Label Studio, Labelbox, CVAT, Scale, or Appen is a plus. Clear written English and strong attention to detail; fluency in another language is a plus. Relevant study or experience in fields such as statistics, linguistics, information science, computer science, library science, or GIS is valued. Experience with AI data labeling, evaluation, synthetic data generation, or guideline writing is a plus. Compensation & Benefits $20 to $40 per hour, depending on project, field, and experience level. Payment is for hours worked. Location Fully remote. Projects may last from one week to several months. Originally posted on Himalayas",
-    "url": "https://himalayas.app/companies/clera/jobs/data-operations-associate-expert-talent-pool-431320612?utm_source=api"
-  },
-  {
-    "job_id": "himalayas_876276478",
+    "job_id": "himalayas_460271098",
     "source": "himalayas",
     "title": "AI Automation Expert (n8n / Make / Zapier / AI Agents)",
     "company": "Kreative Media",
@@ -692,7 +708,7 @@
     "work_mode": "India Hub / Hybrid",
     "experience_text": "",
     "salary_text": null,
-    "posted_text": "2026-11-09",
+    "posted_text": "2026-12-01",
     "skills_listed": [],
     "description": "<div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>Smartsheet is hiring a <strong>Manager, Revenue Operations Analytics</strong> to lead and grow our India-based analytics team in Bangalore. This is a senior people management role at the intersection of analytical strategy and <strong>operational execution — you will own the day-to-day leadership of five Senior Revenue Operations Analysts and one Data Engineer, while serving as a key strategic partner to Go-To Market (GTM) leadership globally.</strong></p> <p>&nbsp;</p> <p><strong>You will drive the analytical agenda that informs Smartsheet's growth strategy, aligning data and analysis around pipeline health, sales productivity, retention, territory effectiveness, services utilization, and commission planning. Your team will be at the center of how the GTM organization understands its business and makes decisions.</strong></p> <p>&nbsp;</p> <p><strong>This role is designed to bring senior analytical leadership into the IST time zone, providing direct, timezone-aligned support to the India-based team while maintaining meaningful overlap with North America Pacific Time leadership. You will also be a bridge to Smartsheet's Bangalore BI and Data Engineering teams, deepening the partnership between Revenue Operations and the broader data platform organization.</strong></p> <p>&nbsp;</p> <p><strong>You will report to our Sr Manager, Revenue Operation Analytics.&nbsp;</strong></p> <p>&nbsp;</p> <p><strong>You Will:</strong></p> <ul> <li>People Leadership &amp; Team Development</li> <ul> <li>Directly manage 5 Senior Revenue Operations Analysts and 1 Data Engineer in Bangalore, providing day-to-day guidance, coaching, and operational support.</li> <li>Set clear priorities, hold the team accountable for high-quality and timely outputs, and own performance management including merit reviews and calibrations.</li> <li>Support career growth through regular 1:1s, identifying skill gaps, and coordinating mentorship and development opportunities.</li> <li>Partner with HR on recruiting,",
     "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8250897"
@@ -706,7 +722,7 @@
     "work_mode": "India Hub / Hybrid",
     "experience_text": "",
     "salary_text": null,
-    "posted_text": "2026-11-09",
+    "posted_text": "2026-12-01",
     "skills_listed": [],
     "description": "<div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>Smartsheet is seeking a dynamic, analytical <strong>Sr. Manager, Strategy and Business Operations to drive strategy, execution and growth for Brandfolder </strong>by Smartsheet. As the General Managers's right hand, you'll enable strategic decision-making, run operations and help drive transform strategic goals into measurable outcomes in a high-visibility, high-accountability, high-velocity role. Brandfolder is at a pivotal moment, transforming our value proposition, GTM, and product lineup for the agentic era, and you will use sharp business acumen and emotional intelligence to help turn goals into results.<br><br><strong><span style=\"font-size: 12pt;\">YOU WILL</span></strong></p> <p><strong>Strategy Planning and Operations</strong></p> <ul> <li>Partner with the GM to build strategic plans - product strategy, roadmap, revenue retention, growth and customer value delivery&nbsp;</li> <li>Lead the annual strategic and financial planning process, connecting workstreams across Product, Finance, and GTM</li> <li>Partner with Revenue Operations to track OKRs, initiative progress, and key adoption, retention, and growth metrics (including dashboards) throughout the year.</li> <li>Help define pricing strategy and ratecards.</li> </ul> <p><strong>Leadership Team Operations</strong></p> <ul> <li>Serve as thought partner and force multiplier to the leadership team, keeping their time and decisions focused on the highest-leverage priorities.</li> <li>Own the leadership operating system — staff meetings, offsites, MBRs, and board or executive touchpoints — ensuring each is purposeful and followed up on.</li> <li>Prepare board, leadership, and investor materials, including narrative, structure, and supporting data.</li> <li>Partner with Finance and Revenue Operations on budget and headcount planning, and support the coordination and reporting needs of global product and tech leaders without slowing functional velocity.</li> </ul> <p><strong>Communications and Culture</strong></p> <u",
     "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8305832"
@@ -724,22 +740,6 @@
     "skills_listed": [],
     "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h4><strong>An overview of this role</strong></h4> <p>As Senior Manager, Total Rewards Operations, India, you'll lead a small team supporting GitLab's global benefits and compensation operations. You'll translate global program priorities into dependable execution, strengthen operational controls, and make processes easier to run and support across regions and time zones. You'll set clear priorities and quality standards while coaching your team to deliver accurate work. You'll support global programs in partnership with their functional owners, rather than set enterprise-wide compensation or benefits strategy.</p> <p><strong>What You’ll Do</strong> &nbsp;</p> <ul> <li>Oversee, coach, and develop the day-to-day responsibilities for the local Benefits Analyst and Senior Total Rewards Operations Analyst, establishing clear ownership, goals, feedback practices, and coverage plans.</li> <li>Prioritize global benefits support and compensation operations work, balancing recurring cycles, service requests, aud",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8909192002"
-  },
-  {
-    "job_id": "ashby_certifyos_759dbd75-07dd-4e64-adf0-7ed47104c605",
-    "source": "ashby",
-    "title": "Operations Analyst, India",
-    "company": "CertifyOS",
-    "location": "Pune, India",
-    "work_mode": "Remote",
-    "experience_text": "",
-    "salary_text": null,
-    "posted_text": "2026-10-19",
-    "skills_listed": [
-      "Operations"
-    ],
-    "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We’re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We’re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. About the role: As an Operations Analyst, you will work closely with your team lead to manage the day-to-day tasks of processing provider credentials, licenses and payor enrollment applications. You will work cross-functionally with many teams to guarantee the smooth running of operations. This is a fully remote position. What you’ll do: - Research, interpret, and evaluate information relevant to provider licensure and continuing medical education in the United States - Complete applications for provider credential, licensure or payor enrollment on behalf of Certify customers - Validate and authenticate information updated on the credentialing, licensing platform and ensure 100% accuracy - Interact with providers and clients over email whenever additional information may be required - Assist with monitoring or new client implementation projects as needed - Summarize your research findings and draft them in clear and concise guideline documents for Certify customers - Assist with other ad hoc projects as needed What you'll need: - Fluency in English - A bachelor's degree or equivalent years of work experience - The ability to conduct large volumes of research, particularly via Google - Strong attention to detail - Have sound knowledge of Microsoft Office and Google applications - Excellent written and verbal communication skills - The ability to meet deadlines and work under pressure Benefits of Working at Certify - At Certify, we’re building with intention and taking care of the people doing the work. - Your w",
-    "url": "https://jobs.ashbyhq.com/certifyos/759dbd75-07dd-4e64-adf0-7ed47104c605"
   },
   {
     "job_id": "ashby_certifyos_0c3664f1-ff46-44e7-a73d-132c9c9ea784",
