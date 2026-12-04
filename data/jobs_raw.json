@@ -539,7 +539,23 @@
     "url": "https://www.glassdoor.co.in/job-listing/epp-analyst-supplier-onboarding-boston-consulting-group-JV_IC2921225_KO0,31_KE32,55.htm?jl=1010335310885"
   },
   {
-    "job_id": "himalayas_50879281",
+    "job_id": "arbeitnow_remote-senior-director-provider-experience-operations-134532",
+    "source": "arbeitnow",
+    "title": "Senior Director, Provider Experience Operations",
+    "company": "Spring Health",
+    "location": "Remote",
+    "work_mode": "Remote",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Operations"
+    ],
+    "description": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job, move, health plan, and life stage. Our AI-native platform helps us deliver personalized support across self-guided tools, coaching, therapy, medication management, and specialty care. With outcomes independently validated by JAMA Network Open and the Validation Institute, Spring Health reaches more than 170 million people worldwide through leading employers, health plans, and partners. As an AI-native company, we believe technology should expand the reach, quality, and humanity of care. Every Spring Health team member is expected to use AI tools thoughtfully, apply human judgment to AI outputs, and keep building AI fluency in ways that support their role and our mission. The Senior Director, Provider Experience Operations will own the strategy and operations that shape the experience of providers across the Spring Health and Alma networks. This leader will play a critical role in how we retain, support, engage, and enable providers to build thriving practices with us while delivering exceptional care to members. This role will lead provider support, enablement, engagement, and performance programs while serving as a highly influential voice for providers across the organization. The Senior Director will identify and remove friction from the provider journey, ensure providers can successfully adopt new products and ways of working, and build scalable experiences that strengthen provider satisfaction, retention, and network performance. This is a full time, fully remote position on our team. Occasional travel may be required for company or team events/meetings. What you'll do: Define and drive the provider experience strategy across Spring Health and Alma, with a focus on helping providers build thriving, sustainable practices within our networks. Identify the moments that matter most across the provider journey and remove friction that impacts satisfaction, engagement, retention, and performance. Serve as a strong voice of the provider, using data, feedback, and frontline insights to influence company priorities, policies, products, and workflows. Build mechanisms to understand provider sentiment and translate insights into clear priorities and measurable improveme",
+    "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-senior-director-provider-experience-operations-134532"
+  },
+  {
+    "job_id": "himalayas_730614729",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -559,7 +575,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_890564936",
+    "job_id": "himalayas_135303817",
     "source": "himalayas",
     "title": "Operations Manager",
     "company": "Syd Life AI",
@@ -581,7 +597,7 @@
     "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_277511425",
+    "job_id": "himalayas_963275081",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -600,7 +616,7 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_932696686",
+    "job_id": "himalayas_339278700",
     "source": "himalayas",
     "title": "Operations Director, Payments",
     "company": "Sporty Group",
@@ -621,7 +637,7 @@
     "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
   },
   {
-    "job_id": "himalayas_285439257",
+    "job_id": "himalayas_382345249",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -641,7 +657,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_932442370",
+    "job_id": "himalayas_612156000",
     "source": "himalayas",
     "title": "CPT-11837 Executive & Operations Virtual Assistant",
     "company": "20four7VA",
@@ -661,7 +677,7 @@
     "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api"
   },
   {
-    "job_id": "himalayas_906483383",
+    "job_id": "himalayas_265724935",
     "source": "himalayas",
     "title": "AI Automation Expert (n8n / Make / Zapier / AI Agents)",
     "company": "Kreative Media",
@@ -740,5 +756,21 @@
     ],
     "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We’re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We’re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. ABOUT THE ROLE: As CertifyOS scales, we need to add rigor & structure to our operational processes to continue driving high customer satisfaction at increasingly attractive unit economics. We’re looking to hire an Operations Manager to lead a critical branch of our Operations team – someone who combines best-in-class leadership with data-driven decision making and a relentless focus on system & process optimization. This individual will oversee a growing production-focused team made up of operations analysts, and other specialists.. WHAT YOU’LL DO: Team Management - You’ll build and manage a team that is responsible for hitting daily and weekly targets; constantly driving towards improved performance of our application processing even as volume grows. - Initially, several analysts and specialists will report to you; you will be responsible for their growth paths and success in their roles, focusing on both individual and team metrics. - Focus areas will include: team structure evolution; building dashboards; operational excellence; and optimizing work distribution systems across a large team. Process Improvement - Your core metrics will be split across speed, quality, and efficiency of application processing. You will be obsessing over ways to improve each of these as volume scales. - New requirements will surface daily; you’ll need to intake information, assess options, and build quickly, developing robust, scalable workflows. - You’ll partner with Product, Engineering, and Data teams to launch and operationa",
     "url": "https://jobs.ashbyhq.com/certifyos/0c3664f1-ff46-44e7-a73d-132c9c9ea784"
+  },
+  {
+    "job_id": "ashby_certifyos_592c5565-6e04-4a54-83ea-e4dc14e9c5d9",
+    "source": "ashby",
+    "title": "Senior Operations Analyst",
+    "company": "CertifyOS",
+    "location": "Bengaluru, India",
+    "work_mode": "Remote",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "2026-12-03",
+    "skills_listed": [
+      "Operations"
+    ],
+    "description": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. We’re solving that problem. Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale. Our vision is simple: One API. One provider ID. Frictionless provider data. We’re backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. We’re building a high-ownership team focused on solving real infrastructure problems that impact millions of patients. ABOUT THE ROLE: As a Senior Operations Analyst, you will work closely with your team lead to manage the day-to-day tasks of processing provider credentials, licenses and payor enrollment applications. You will work cross-functionally with many teams to guarantee the smooth running of operations. This is a fully remote position. WHAT YOU’LL DO: - Research, interpret, and evaluate information relevant to provider licensure and continuing medical education in the United States. - Complete applications for provider credentials, licensure or payor enrollment on behalf of Certify customers. - Validate and authenticate information updated on the credentialing and licensing platform and ensure 100% accuracy. - Interact with providers and clients over email whenever additional information may be required. - Assist with monitoring or new client implementation projects as needed. - Summarize your research findings and draft them in clear and concise guideline documents for Certify customers. - Assist with other ad hoc projects as needed. WHAT YOU’LL NEED: - 7–8 years of overall experience, including a minimum of 2–3 years of hands-on experience in Credentialing. - Serve as the senior subject-matter expert (SME) and escalation point for complex cases, exception reviews, and stalled external approvals. - Mentor junior operations specialists and coordinators on best practices, system tools, and policy updates. - Fluency in English. - A bachelor's degree or equivalent years of work experience. - The ability to conduct large ",
+    "url": "https://jobs.ashbyhq.com/certifyos/592c5565-6e04-4a54-83ea-e4dc14e9c5d9"
   }
 ]
