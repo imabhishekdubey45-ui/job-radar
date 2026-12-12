@@ -539,7 +539,23 @@
     "url": "https://www.glassdoor.co.in/job-listing/epp-analyst-supplier-onboarding-boston-consulting-group-JV_IC2921225_KO0,31_KE32,55.htm?jl=1010335310885"
   },
   {
-    "job_id": "himalayas_931786366",
+    "job_id": "arbeitnow_director-global-sales-enablement-programs-paris-189174",
+    "source": "arbeitnow",
+    "title": "Director, Global Sales Enablement Programs",
+    "company": "Mistral.ai",
+    "location": "Paris",
+    "work_mode": "Overseas Visa-Sponsored",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Business"
+    ],
+    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About the role Mistral's sales organization is growing fast, and several hundred sellers will join in the next year across Europe, the Americas, APAC and the Middle East. As Director, Global Sales Enablement Programs, you are responsible for how quickly every new seller ramps to productivity, and for the confidence and competence they bring to customer conversations from then on. You do that through onboarding first, then through ongoing enablement on what we sell, how we sell it, and how we run the business. You hire and build a team of program managers who focus on designing excellent programs, and you stay hands-on yourself while the team grows. You decide which programs are global and which stay regional. Regional enablement leads bring you feedback from the field and programs that work locally, and you turn the best of them into global programs. What you'll own Onboarding, end to end. The GTM Bootcamp and the path from a seller's first week to a productive pipeline: learning path, bootcamp, certification, and the 30/60/90 expectations managers hold new hires to. You run it at the pace hiring demands, including quarters when the intake doubles. The global program portfolio. Ongoing enablement across what we sell, how we sell, and how we run the business. This includes the bi-weekly GTM enablement cadence, product launch readiness, sales methodology (MEDDPICC and our Value Framework), skills programs (discovery, value selling, executive engagement, AE and DS collaboration, pricing, negotiation), manager enablement and sales kickoff content. The team. Lead one program manager already in seat and hire four more by June. Set the quality bar, give clear objectives, give direct feedback, and grow people into their next level. You're accountable for what the team ships, and you ship alongside them",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/director-global-sales-enablement-programs-paris-189174"
+  },
+  {
+    "job_id": "himalayas_892261565",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -559,7 +575,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_446693049",
+    "job_id": "himalayas_843828550",
     "source": "himalayas",
     "title": "Operations Manager",
     "company": "Syd Life AI",
@@ -581,7 +597,7 @@
     "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_895734246",
+    "job_id": "himalayas_556691103",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -600,7 +616,7 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_585431343",
+    "job_id": "himalayas_181545390",
     "source": "himalayas",
     "title": "Operations Director, Payments",
     "company": "Sporty Group",
@@ -621,7 +637,7 @@
     "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
   },
   {
-    "job_id": "himalayas_101338631",
+    "job_id": "himalayas_104613929",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -641,7 +657,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_28892384",
+    "job_id": "himalayas_877280367",
     "source": "himalayas",
     "title": "Wholesale & Sales Operations AI Training Specialist — Task Creation & Model Eval",
     "company": "Rise Data Labs",
@@ -674,22 +690,6 @@
     ],
     "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are looking for a Head of AI Native Operations to build the autonomous systems that run Supabase. Supabase is building an AI-native internal operating system, where agents carry the operational load end to end. We are standing up a new central team to build that platform and run it in production. This is the role that leads it, and it is hands-on. You design the architecture, build the first versions of the critical pieces, and are accountable for whether every agent we run is correct, safe, and improving over time. We build rather than buy, and there are no settled best practices for most of this yet, so you will be setting them. You will lead a team of senior individual contributors extending the platform and driving adoption across teams. What You’ll Be Responsible For In this role, you’ll: Own the agent platform architecture: The harness and orchestration layer and connectors into company systems, shared context and memory, and the path from prototype to production. Catch regressions before they ship: Model, prompt, and tool changes can’t ship until they pass the evals. When a new model comes out, you know within hours whether to adopt it. Make every agent observable: Every run and every decision is traced. For any agent at any time, you can answer what it did, why, what it cost, and how its quality is trending. Own safety and trust: Design the controls that let agents act without a human in the loop: least-privilege credentials, hard policy limits, escalation thresholds, audit logs, sandboxing, and prompt-injection defenses. Replace workflows, don’t assist them: Pick the workflows agents can fully own today and take them to production. Turn wins into a platform: Package what works into reusable components, templates, and eval harnesses so other teams can ship their own production agents without starting from scratch. Build and direct the team: Hire and grow senior ICs, review their designs and pull requests, and hold the quality bar. Measure what matters: Track workflows automated, eval pass rates, cost per run, and work absorbed against the hiring plan. How You’ll Think A Point of View on Where Automation Wins You have a thesis about how AI and automation chang",
     "url": "https://jobicy.com/jobs/159382-head-of-ai-native-operations"
-  },
-  {
-    "job_id": "jobicy_160713",
-    "source": "jobicy",
-    "title": "Onboarding Documents Associate",
-    "company": "Clipboard",
-    "location": "Remote (APAC)",
-    "work_mode": "Remote",
-    "experience_text": "Any",
-    "salary_text": null,
-    "posted_text": "2026-12-10",
-    "skills_listed": [
-      "Admin & Virtual Assistance"
-    ],
-    "description": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and their families while providing essential care to millions of people across the U.S. Founded in 2016, we are a remote-first team of over 1,000 people building a top Y-Combinator company and have been profitable since 2022. We’re the leader in Long-Term Care staffing and are rapidly expanding into Home Health, Hospitals, and more, meaning we have more work to do than people to do it, and are growing our team to support millions more people and their communities. Overview Our Operations team is hiring an Onboarding Documents Associate to support and maintain the quality of our onboarding processes for healthcare professionals joining our platform. This is a detail-oriented individual contributor role focused on reviewing and validating onboarding documentation. You’ll play a key role in ensuring professionals can get to work quickly while meeting compliance standards across facilities and regulatory requirements. You’ll work closely with cross-functional teams to execute against defined workflows, manage document queues, and improve internal processes, ensuring our onboarding systems remain accurate, efficient, and scalable. What You’ll Do Review and validate onboarding documents submitted by professionals, ensuring accuracy, completeness, and compliance with facility, local, state, and federal guidelines Monitor and manage queues for document submissions, backlogs, and expirations during assigned shifts, acting on real-time prioritization Own and execute daily tasks including document status updates, document mapping, resolving unread submissions, and supporting special projects Contribute to ongoing improvements by reviewing internal policies and recommending updates that enhance clarity and efficiency Collaborate with cross-functional teams to resolve document-related inquiries and improve internal workflows Communicate clearly via Slack and other internal tools to ensure alignment and resolution of issues Stay informed on evolving documentation standards and product updates to ensure consistent, accurate decision-making Meet targets for document review time, accuracy, and throughput, contributing to both individual and team performance goals What We’re Looking ",
-    "url": "https://jobicy.com/jobs/160713-onboarding-documents-associate"
   },
   {
     "job_id": "gh_gitlab_8909192002",
