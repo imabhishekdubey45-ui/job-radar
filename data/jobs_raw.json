@@ -539,6 +539,22 @@
     "url": "https://www.glassdoor.co.in/job-listing/epp-analyst-supplier-onboarding-boston-consulting-group-JV_IC2921225_KO0,31_KE32,55.htm?jl=1010335310885"
   },
   {
+    "job_id": "arbeitnow_data-center-operations-manager-besse-sur-braye-pays-de-la-loire-351567",
+    "source": "arbeitnow",
+    "title": "Data Center Operations Manager",
+    "company": "Mistral.ai",
+    "location": "Bessé-sur-Braye, Pays de la Loire",
+    "work_mode": "Overseas Visa-Sponsored",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Engineering & Infra"
+    ],
+    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About the Role Mistral is seeking a Data Center Operations Manager to oversee the build, run, and operational excellence of our data centers in the Paris Region. This role is critical to ensuring the reliability, security, and efficiency of our HPC infrastructure as we scale our AI capabilities. Primary Location: Besse-sur-Braye Key Responsibilities • Lead the operational management of Mistral’s data centers ensuring seamless coordination and high availability. • Organise and manage onsite operations, technical support, maintenance, and emergency response to ensure 24/7 reliability. • Coordinate hardware deployment, upgrades, and decommissioning with third-party suppliers, ensuring alignment with project timelines. • Follow industry best practices to ensure high-quality installations and adherence to security protocols, contractual obligations, and regulatory requirements. • Oversee ticketing systems for incident resolution, ensuring timely communication and stakeholder updates. • Manage inventory of spare parts and logistics to minimise downtime and maintain operational continuity. • Problem-solve technical issues and mediate challenges to ensure maximum uptime and performance of data center resources. • Provide regular updates to internal and external stakeholders on operational status, risks, and improvements. • Manage local contracts with DC providers and OEM. • Manage the site’s annual operating budget (OpEx) for utilities, maintenance services, and consumables, driving site cost efficiency. • Establish, implement, and enforce robust Health, Safety, and Environmental (HSE) policies and protocols for all site personnel, contractors, and visitors, ensuring compliance with local regulations. • Identify and implement opportunities for the automation of routine operations tasks (e.g., alert han",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-operations-manager-besse-sur-braye-pays-de-la-loire-351567"
+  },
+  {
     "job_id": "arbeitnow_hr-generalist-people-ops-automation-specialist-munich-216901",
     "source": "arbeitnow",
     "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
@@ -555,23 +571,7 @@
     "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/hr-generalist-people-ops-automation-specialist-munich-216901"
   },
   {
-    "job_id": "arbeitnow_director-global-sales-enablement-programs-paris-189174",
-    "source": "arbeitnow",
-    "title": "Director, Global Sales Enablement Programs",
-    "company": "Mistral.ai",
-    "location": "Paris",
-    "work_mode": "Overseas Visa-Sponsored",
-    "experience_text": "",
-    "salary_text": null,
-    "posted_text": "Live API",
-    "skills_listed": [
-      "Business"
-    ],
-    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About the role Mistral's sales organization is growing fast, and several hundred sellers will join in the next year across Europe, the Americas, APAC and the Middle East. As Director, Global Sales Enablement Programs, you are responsible for how quickly every new seller ramps to productivity, and for the confidence and competence they bring to customer conversations from then on. You do that through onboarding first, then through ongoing enablement on what we sell, how we sell it, and how we run the business. You hire and build a team of program managers who focus on designing excellent programs, and you stay hands-on yourself while the team grows. You decide which programs are global and which stay regional. Regional enablement leads bring you feedback from the field and programs that work locally, and you turn the best of them into global programs. What you'll own Onboarding, end to end. The GTM Bootcamp and the path from a seller's first week to a productive pipeline: learning path, bootcamp, certification, and the 30/60/90 expectations managers hold new hires to. You run it at the pace hiring demands, including quarters when the intake doubles. The global program portfolio. Ongoing enablement across what we sell, how we sell, and how we run the business. This includes the bi-weekly GTM enablement cadence, product launch readiness, sales methodology (MEDDPICC and our Value Framework), skills programs (discovery, value selling, executive engagement, AE and DS collaboration, pricing, negotiation), manager enablement and sales kickoff content. The team. Lead one program manager already in seat and hire four more by June. Set the quality bar, give clear objectives, give direct feedback, and grow people into their next level. You're accountable for what the team ships, and you ship alongside them",
-    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/director-global-sales-enablement-programs-paris-189174"
-  },
-  {
-    "job_id": "himalayas_134170311",
+    "job_id": "himalayas_927753902",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -591,7 +591,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_211501142",
+    "job_id": "himalayas_530974069",
     "source": "himalayas",
     "title": "Operations Manager",
     "company": "Syd Life AI",
@@ -613,7 +613,7 @@
     "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_750553602",
+    "job_id": "himalayas_49781603",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -632,7 +632,7 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_877295758",
+    "job_id": "himalayas_737076611",
     "source": "himalayas",
     "title": "Operations Director, Payments",
     "company": "Sporty Group",
@@ -653,7 +653,7 @@
     "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
   },
   {
-    "job_id": "himalayas_876805916",
+    "job_id": "himalayas_701763883",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -673,7 +673,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_475838322",
+    "job_id": "himalayas_730376327",
     "source": "himalayas",
     "title": "Wholesale & Sales Operations AI Training Specialist — Task Creation & Model Eval",
     "company": "Rise Data Labs",
@@ -690,22 +690,6 @@
     ],
     "description": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including wholesale trade, sales operations, and distribution. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data. Job Overview As a Wholesale & Sales Operations AI Training Specialist at Rise Data Labs , you will play a crucial role in training and enhancing AI models specifically tailored for the wholesale trade domain. This role centers on benchmark task creation and evaluation: you'll author realistic, economically valuable wholesale and sales tasks and rubrics based on your own professional experience, then grade AI-generated deliverables against them. What You'll Do Author realistic task scenarios from your own work — e.g., building a sales performance model, processing and analyzing order data, or preparing a client proposal or account review Contribute the kinds of reference materials you'd normally use (order data, pricing sheets, account spreadsheets) Write rubrics specifying what a correct deliverable requires — accurate calculations, correct file structure, professional formatting Grade AI-generated deliverables (frequently Excel models, with some Word/PowerPoint) against your rubric Participate in calibration sessions with other evaluators to align scoring standards Preferred Qualifications Prior hands-on experience in wholesale sales, account management, distribution, or order/logistics operations Strong Excel skills and comfort with data-heavy deliverables Prior experience with AI model training, evaluation, or benchmark development is a plus What We Offer At Rise Data Labs , we value our contributors and strive to create a supportive, flexible working environment. We offer opportunities for professional development in the AI field and the chance to work on innovative projects that directly shape the future of AI in wholesale and sales operations work. Originally posted on Himalayas",
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/wholesale-sales-operations-ai-training-specialist-task-creation-model-eval?utm_source=api"
-  },
-  {
-    "job_id": "jobicy_159382",
-    "source": "jobicy",
-    "title": "Head of AI Native Operations",
-    "company": "Supabase",
-    "location": "Remote (Anywhere)",
-    "work_mode": "Remote",
-    "experience_text": "Senior",
-    "salary_text": null,
-    "posted_text": "2026-12-07",
-    "skills_listed": [
-      "Product & Operations"
-    ],
-    "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are looking for a Head of AI Native Operations to build the autonomous systems that run Supabase. Supabase is building an AI-native internal operating system, where agents carry the operational load end to end. We are standing up a new central team to build that platform and run it in production. This is the role that leads it, and it is hands-on. You design the architecture, build the first versions of the critical pieces, and are accountable for whether every agent we run is correct, safe, and improving over time. We build rather than buy, and there are no settled best practices for most of this yet, so you will be setting them. You will lead a team of senior individual contributors extending the platform and driving adoption across teams. What You’ll Be Responsible For In this role, you’ll: Own the agent platform architecture: The harness and orchestration layer and connectors into company systems, shared context and memory, and the path from prototype to production. Catch regressions before they ship: Model, prompt, and tool changes can’t ship until they pass the evals. When a new model comes out, you know within hours whether to adopt it. Make every agent observable: Every run and every decision is traced. For any agent at any time, you can answer what it did, why, what it cost, and how its quality is trending. Own safety and trust: Design the controls that let agents act without a human in the loop: least-privilege credentials, hard policy limits, escalation thresholds, audit logs, sandboxing, and prompt-injection defenses. Replace workflows, don’t assist them: Pick the workflows agents can fully own today and take them to production. Turn wins into a platform: Package what works into reusable components, templates, and eval harnesses so other teams can ship their own production agents without starting from scratch. Build and direct the team: Hire and grow senior ICs, review their designs and pull requests, and hold the quality bar. Measure what matters: Track workflows automated, eval pass rates, cost per run, and work absorbed against the hiring plan. How You’ll Think A Point of View on Where Automation Wins You have a thesis about how AI and automation chang",
-    "url": "https://jobicy.com/jobs/159382-head-of-ai-native-operations"
   },
   {
     "job_id": "gh_gitlab_8909192002",
