@@ -1,15 +1,15 @@
 {
-  "last_refreshed_utc": "2026-12-21 09:25 UTC",
-  "last_refreshed_ist": "21 Dec 2026, 02:55 PM IST",
-  "total_jobs": 35,
-  "live_fetched_count": 9,
+  "last_refreshed_utc": "2026-12-22 09:22 UTC",
+  "last_refreshed_ist": "22 Dec 2026, 02:52 PM IST",
+  "total_jobs": 38,
+  "live_fetched_count": 12,
   "seed_count": 26,
   "source_status": {
-    "arbeitnow": "ok (0/74 relevant)",
-    "himalayas": "ok (8/33 relevant)",
-    "jobicy": "ok (0/23 relevant)",
+    "arbeitnow": "ok (3/43 relevant)",
+    "himalayas": "ok (8/30 relevant)",
+    "jobicy": "ok (0/36 relevant)",
     "remotive": "ok (0/7 relevant)",
-    "greenhouse": "ok (0/44 across 3 boards)",
-    "ashby": "ok (1/16 across 4 boards)"
+    "greenhouse": "ok (0/46 across 3 boards)",
+    "ashby": "ok (1/15 across 3 boards)"
   }
 }
