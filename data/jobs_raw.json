@@ -555,23 +555,7 @@
     "url": "https://www.arbeitnow.nl/jobs/companies/aios-yc-w20s21/site-operations-lead-at-aios-on-site-hengelo-nl-eur130k-eur185k-yr-inc-equity-475020"
   },
   {
-    "job_id": "arbeitnow_finance-ai-automation-analyst-amsterdam-274254",
-    "source": "arbeitnow",
-    "title": "Finance AI & Automation Analyst",
-    "company": "Experiencegift",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "work_mode": "Overseas Visa-Sponsored",
-    "experience_text": "",
-    "salary_text": null,
-    "posted_text": "Live API",
-    "skills_listed": [
-      "Finance"
-    ],
-    "description": "About us Experiencegift is home to Hotelgift, Flightgift, Traingift, Activitygift and Travelgift. Our gift cards can be redeemed for hotels, flights, train journeys and activities worldwide, and are sold in over 50 countries. Because we believe in experiences over things. In 2026 our founders also launched Away.ai , an AI travel platform that turns a simple conversation into a complete, booked trip. We’re a team of 40+ colleagues from more than 15 nationalities, working from our offices in Amsterdam and Athens. As a fast-growing scale-up, we move quickly and give people real ownership of their work. The role We’ve built our own AI-powered finance platform. It runs a group of 12 companies in four currencies. It does the routine work on its own and raises only the exceptions for a person to approve. Today it codes supplier invoices, matches bank lines, prepares payment runs and builds most of the month-end close, with checks running every night. We’re looking for a curious finance professional in the early years of their career to help us take it further. You’ll build the agents and checks that run the books and make sure every number they produce is correct. In time you become the person other teams come to when they want their work automated. You’ll join a finance team of three, alongside the Finance Lead and the Controller. The three of you own the day-to-day books together, and you lead on building. From the start, what you build goes live and is used every day by your team and your colleagues. What you’ll do Design, build and run AI workflows for finance on our platform (Python and SQL, written with AI coding tools), documented and auditable so anyone can see what an agent did and why. Teach our AI colleague new work: coding invoices, matching transactions, flagging anomalies, and writing the automated checks that test each figure before it is posted to the accounts. Build AI and automation into reconciliations and the close, so checks run every night and raise only the exceptions. Own internal reporting and work with our data team on ledger and sales data to answer questions about cash, margins and customer behaviour. Build tools for the rest of the business. Some of what’s waiting for you: KPI dashboards and refund automation for Operations, spend and lifetime value by brand and country for Marketing, and a rolling forecast and a monthly pack that builds itself for the founders. What you can expect from us €55,000 to €70,000 gross a year, depending on",
-    "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254"
-  },
-  {
-    "job_id": "himalayas_830101483",
+    "job_id": "himalayas_849698149",
     "source": "himalayas",
     "title": "Founding Head of Operations",
     "company": "Clera",
@@ -591,7 +575,7 @@
     "url": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api"
   },
   {
-    "job_id": "himalayas_596782505",
+    "job_id": "himalayas_327022833",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -611,7 +595,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_790764773",
+    "job_id": "himalayas_673891582",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -630,7 +614,7 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_10642691",
+    "job_id": "himalayas_32904767",
     "source": "himalayas",
     "title": "Operations Director, Payments",
     "company": "Sporty Group",
@@ -651,7 +635,7 @@
     "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
   },
   {
-    "job_id": "himalayas_285454203",
+    "job_id": "himalayas_327821424",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -671,7 +655,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_538851704",
+    "job_id": "himalayas_389720592",
     "source": "himalayas",
     "title": "CPT-11837 Executive & Operations Virtual Assistant",
     "company": "20four7VA",
@@ -691,7 +675,7 @@
     "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api"
   },
   {
-    "job_id": "himalayas_444234941",
+    "job_id": "himalayas_386857414",
     "source": "himalayas",
     "title": "Wholesale & Sales Operations AI Training Specialist — Task Creation & Model Eval",
     "company": "Rise Data Labs",
