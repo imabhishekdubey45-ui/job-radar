@@ -539,6 +539,38 @@
     "url": "https://www.glassdoor.co.in/job-listing/epp-analyst-supplier-onboarding-boston-consulting-group-JV_IC2921225_KO0,31_KE32,55.htm?jl=1010335310885"
   },
   {
+    "job_id": "arbeitnow_people-ops-specialist-stuttgart-323111",
+    "source": "arbeitnow",
+    "title": "People Ops Specialist (m/f/d)",
+    "company": "Sereact GmbH",
+    "location": "Stuttgart Schockenriedstr. 17",
+    "work_mode": "Overseas Visa-Sponsored",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Business Operations"
+    ],
+    "description": "People Operations Specialist (m/f/d) Who We Are: We build the intelligence that lets robots sense, reason, and act in the real world. We are moving it beyond the lab and into everyday industrial settings like warehouses and factories. Our technology closes the automation gaps that traditional systems can't solve. We are on a mission to redefine how physical work gets done, and we're looking for curious, bold thinkers to help shape the future of robotics with us. Overview: We are looking for a People Operations Specialist to run the day-to-day of our people processes as we scale across Europe and the US. You will own the employee lifecycle from contract to offboarding. You will keep our HR operations accurate and compliant, and make sure every employee and manager gets fast, reliable answers. This is a hands-on role with a lot of room to improve how things work. Your Responsibilities: Onboarding & Offboarding Run onboarding end to end: contracts, documentation, system access, equipment coordination and first-week schedules. Manage offboarding, including notice and contract handling, exit interviews and final documentation. Keep onboarding and offboarding checklists current and improve them based on feedback. HR Administration & Compliance Prepare employment contracts, amendments, certificates and other HR documents. Maintain accurate employee records and keep our HR systems up to date. Prepare monthly payroll inputs and coordinate with our payroll provider. Track absences, vacation, sick leave and working time in line with company policy and German labor law. Support visa and work permit processes for international hires, together with external advisors. Employee Support Be the first point of contact for employees and managers on everyday HR questions. Escalate complex labor-law or employee-relations cases and help resolve them. Help managers with practical processes such as probation reviews, contract changes and leave requests. Process & Culture Document HR processes and policies and keep them easy to find and follow. Help roll out new policies, tools and programs, including learning and development initiatives. Organize team events and help run feedback and engagement surveys. Qualifications: Education & Experience Degree in Business Administration, Psychology, HR Management or a comparable qualification. 2 to 4 years of experience in HR operations or HR generalist work, ideally in a startup or fast-growing tech company. Professional Competencies Working",
+    "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111"
+  },
+  {
+    "job_id": "arbeitnow_robotics-operations-specialist-paris-207797",
+    "source": "arbeitnow",
+    "title": "Robotics Operations Specialist",
+    "company": "Mistral.ai",
+    "location": "Paris",
+    "work_mode": "Overseas Visa-Sponsored",
+    "experience_text": "",
+    "salary_text": null,
+    "posted_text": "Live API",
+    "skills_listed": [
+      "Science"
+    ],
+    "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. About the Role We're looking for a hands-on Robotics Operations Specialist to support teleoperation sessions, robot benchmarks, robotics data quality, and evaluation runs. You'll work closely with engineers and operators to ensure sessions run on time and on spec - troubleshooting hardware issues in real time, preparing evaluation environments, and helping improve operational processes. Responsibilities Teleoperations Support & Operator Relations Provide hands-on support during teleoperation sessions: setup, monitoring, and real-time troubleshooting Debug equipment issues (connectivity, hardware faults, peripheral failures) and escalate when needed Manage session scheduling, collector onboarding, equipment handoff, and session-readiness checks Travel to client sites and data collection locations to onboard and train operators on teleoperation systems, protocols, and best practices Serve as the liaison between operators and hardware/data collection teams - systematically gathering feedback on equipment usability, workflow friction, and potential improvements Synthesize actionable insights to inform hardware development and process decisions Benchmark & Evaluation Operations Support execution of robot benchmarks and evaluations alongside research and engineering teams Prepare robots, stations, props, and task environments according to defined protocols Ensure consistent resets, trial conditions, and operator execution across runs Investigate failed or inconsistent runs to identify whether issues stem from the model, robot hardware, environment setup, or operator execution Data Quality & Annotation Review collected datasets to assess quality, flag inconsistencies, and ensure data meets training standards Onboard annotators on robotics annotations to assess video quality Perform data analysis to id",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797"
+  },
+  {
     "job_id": "arbeitnow_site-operations-lead-at-aios-on-site-hengelo-nl-eur130k-eur185k-yr-inc-equity-475020",
     "source": "arbeitnow",
     "title": "Site Operations Lead at AIOS — On-site Hengelo NL, €130k–€185k/yr inc equity",
@@ -555,7 +587,7 @@
     "url": "https://www.arbeitnow.nl/jobs/companies/aios-yc-w20s21/site-operations-lead-at-aios-on-site-hengelo-nl-eur130k-eur185k-yr-inc-equity-475020"
   },
   {
-    "job_id": "himalayas_849698149",
+    "job_id": "himalayas_923517802",
     "source": "himalayas",
     "title": "Founding Head of Operations",
     "company": "Clera",
@@ -575,7 +607,7 @@
     "url": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api"
   },
   {
-    "job_id": "himalayas_327022833",
+    "job_id": "himalayas_137655846",
     "source": "himalayas",
     "title": "QuickBooks Expert with Sales Operations Experience",
     "company": "Rise Data Labs",
@@ -595,7 +627,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/quickbooks-expert-with-sales-operations-experience?utm_source=api"
   },
   {
-    "job_id": "himalayas_673891582",
+    "job_id": "himalayas_612979321",
     "source": "himalayas",
     "title": "Revenue Operations Manager",
     "company": "Canonical",
@@ -614,7 +646,7 @@
     "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api"
   },
   {
-    "job_id": "himalayas_32904767",
+    "job_id": "himalayas_64643546",
     "source": "himalayas",
     "title": "Operations Director, Payments",
     "company": "Sporty Group",
@@ -635,7 +667,7 @@
     "url": "https://himalayas.app/companies/sporty-group/jobs/operations-director-payments?utm_source=api"
   },
   {
-    "job_id": "himalayas_327821424",
+    "job_id": "himalayas_899161526",
     "source": "himalayas",
     "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
     "company": "Rise Data Labs",
@@ -655,7 +687,7 @@
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api"
   },
   {
-    "job_id": "himalayas_389720592",
+    "job_id": "himalayas_822874641",
     "source": "himalayas",
     "title": "CPT-11837 Executive & Operations Virtual Assistant",
     "company": "20four7VA",
@@ -675,7 +707,7 @@
     "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api"
   },
   {
-    "job_id": "himalayas_386857414",
+    "job_id": "himalayas_410959296",
     "source": "himalayas",
     "title": "Wholesale & Sales Operations AI Training Specialist — Task Creation & Model Eval",
     "company": "Rise Data Labs",
